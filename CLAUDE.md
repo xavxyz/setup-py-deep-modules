@@ -10,4 +10,4 @@ Default five-role vocabulary, label strings unchanged. See `docs/agents/triage-l
 
 ### Domain docs
 
-Single-context: `CONTEXT.md` + `docs/adr/` at the repo root. See `docs/agents/domain.md`.
+Single-context: `GLOSSARY.md` + `docs/adr/` at the repo root. See `docs/agents/domain.md`.
